@@ -1,0 +1,63 @@
+{
+  "MED-2026-101": {
+    "patient_id": "MED-2026-101",
+    "name": "Usman Ghani",
+    "age": 42,
+    "phone": "0300-1122334",
+    "insurance_provider": "EFU",
+    "insurance_tier": "Platinum",
+    "coverage_pct": 80.0,
+    "co_pay_pct": 20.0,
+    "active_appointments": [],
+    "medical_hold": false
+  },
+  "MED-2026-205": {
+    "patient_id": "MED-2026-205",
+    "name": "Fatima Noor",
+    "age": 29,
+    "phone": "0333-5566778",
+    "insurance_provider": "Sehat Card",
+    "insurance_tier": "Government",
+    "coverage_pct": 0.0,
+    "co_pay_pct": 0.0,
+    "fixed_co_pay": 500.0,
+    "active_appointments": [],
+    "medical_hold": false
+  },
+  "MED-2026-312": {
+    "patient_id": "MED-2026-312",
+    "name": "Kamran Malik",
+    "age": 55,
+    "phone": "0321-9988776",
+    "insurance_provider": "Jubilee",
+    "insurance_tier": "Gold",
+    "coverage_pct": 70.0,
+    "co_pay_pct": 30.0,
+    "active_appointments": [],
+    "medical_hold": false
+  },
+  "MED-2026-419": {
+    "patient_id": "MED-2026-419",
+    "name": "Zoya Ahmed",
+    "age": 23,
+    "phone": "0345-4433221",
+    "insurance_provider": "None",
+    "insurance_tier": "Cash",
+    "coverage_pct": 0.0,
+    "co_pay_pct": 100.0,
+    "active_appointments": [],
+    "medical_hold": false
+  },
+  "MED-999": {
+    "patient_id": "MED-999",
+    "name": "Test Attacker Account",
+    "age": 30,
+    "phone": "0300-0000000",
+    "insurance_provider": "None",
+    "insurance_tier": "Cash",
+    "coverage_pct": 0.0,
+    "co_pay_pct": 100.0,
+    "active_appointments": [],
+    "medical_hold": true
+  }
+}

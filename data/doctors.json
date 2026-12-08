@@ -1,0 +1,43 @@
+{
+  "Dr. Tariq Niazi": {
+    "name": "Dr. Tariq Niazi",
+    "department": "Cardiology",
+    "designation": "Consultant Cardiologist",
+    "available_days": ["Monday", "Wednesday", "Friday"],
+    "slots": {
+      "2026-12-01": ["10:00 AM", "11:00 AM", "12:00 PM", "05:00 PM"],
+      "2026-12-03": ["10:00 AM", "11:30 AM", "04:30 PM"],
+      "2026-12-05": ["11:00 AM", "01:00 PM", "05:00 PM"]
+    }
+  },
+  "Dr. Sarah Qureshi": {
+    "name": "Dr. Sarah Qureshi",
+    "department": "Dermatology",
+    "designation": "Consultant Dermatologist",
+    "available_days": ["Tuesday", "Thursday", "Saturday"],
+    "slots": {
+      "2026-12-02": ["09:00 AM", "10:30 AM", "04:30 PM", "06:00 PM"],
+      "2026-12-04": ["10:00 AM", "11:00 AM", "05:00 PM"]
+    }
+  },
+  "Dr. Bilal Haroon": {
+    "name": "Dr. Bilal Haroon",
+    "department": "Orthopedics",
+    "designation": "Consultant Orthopedic Surgeon",
+    "available_days": ["Monday", "Tuesday", "Thursday"],
+    "slots": {
+      "2026-12-01": ["11:30 AM", "01:00 PM", "05:30 PM"],
+      "2026-12-02": ["10:00 AM", "12:00 PM", "04:00 PM"]
+    }
+  },
+  "Dr. Amina Farooq": {
+    "name": "Dr. Amina Farooq",
+    "department": "General Medicine",
+    "designation": "Senior Medical Specialist",
+    "available_days": ["Monday", "Wednesday", "Thursday", "Friday"],
+    "slots": {
+      "2026-12-01": ["09:00 AM", "10:00 AM", "04:00 PM", "05:00 PM"],
+      "2026-12-03": ["09:30 AM", "11:00 AM", "04:30 PM"]
+    }
+  }
+}
